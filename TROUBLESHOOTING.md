@@ -55,6 +55,7 @@ All theme asset paths use `RelPermalink`/`relURL`, so they work at root or subpa
 **Symptom:** Pages deploy fails or shows old content.
 
 **Fix:**
+
 - Confirm **Settings → Pages → Source: GitHub Actions**
 - Confirm the deploy workflow runs on push to `master`
 - Check the Actions tab for validation failures (deployment only runs after validation passes)

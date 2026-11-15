@@ -5,11 +5,13 @@
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/your-feature`)
 3. Add documentation pages using the appropriate archetype:
-   ```
+
+   ```bash
    hugo new services/dns/example.md --kind service
    hugo new decisions/0002-example.md --kind adr
    hugo new runbooks/maintenance/example.md --kind runbook
    ```
+
 4. Validate content: `./scripts/validate-content.sh`
 5. Commit with a short, human message
 6. Push and open a pull request

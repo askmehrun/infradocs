@@ -3,6 +3,7 @@
 ## Project Overview
 
 **InfraDocs** — Enterprise-grade infrastructure documentation template/framework.
+
 - **Stack:** Hugo v0.169.0+extended, custom "Noir Matte" theme (infrabook)
 - **Output:** GitHub Pages (deployed from `/public` on `master`)
 
@@ -14,7 +15,7 @@ InfraDocs is a general-purpose documentation template for documenting infrastruc
 
 ### Content Structure (Atomic — one data point = one page)
 
-```
+```text
 content/
 ├── _index.md                    # Home
 ├── getting-started/
@@ -83,7 +84,7 @@ content/
 ## Theme: Noir Matte (`themes/infrabook/`)
 
 | Property | Value |
-|----------|-------|
+| ---------- | ------- |
 | Background | `#0f0f0f` (flat matte carbon black, **no gradients**) |
 | Accent | `#8a6bd3` (Iris, accessible) — deep `#3a2580` |
 | Fonts | Sans: `Inter`, Mono: `JetBrains Mono` |
@@ -99,6 +100,7 @@ content/
 ## Hugo Conventions
 
 ### Front Matter
+
 ```yaml
 ---
 title: "Page Title"
@@ -108,12 +110,14 @@ draft: false            # optional, boolean
 weight: 10              # optional, non-negative integer
 ---
 ```
+
 - Navigation is determined by Hugo's content hierarchy (where a file lives under `content/`), not by front matter
 - **No `draft: true`** — archetypes/default.md has it removed
 - No taxonomy, tags, dates
 - Section `_index.md` files have only `title` and optional `description`
 
 ### Templates (`layouts/`)
+
 - `baseof.html` — shell, sidebar nav, footer; nav logic:
   - Home → list sections
   - Section/leaf → siblings with `active` class via `eq $currentPage.RelPermalink .RelPermalink`
@@ -124,6 +128,7 @@ weight: 10              # optional, non-negative integer
 - `single.html` — content pages: title only
 
 ### Config (`hugo.yaml`)
+
 ```yaml
 # Change baseURL to your GitHub Pages URL, e.g. https://<user>.github.io/<repo>/
 baseURL: https://<USERNAME>.github.io/<REPO>/
@@ -154,7 +159,7 @@ markup:
 ## Commands
 
 | Task | Command |
-|------|---------|
+| ------ | --------- |
 | Dev server (live reload) | `hugo server --bind 0.0.0.0 --port 1313 --disableFastRender` |
 | Production build | `hugo --gc --minify` |
 | Clean build | `rm -rf public && hugo --gc --minify` |
@@ -170,6 +175,7 @@ markup:
 5. **No `.claude/` in repo** — excluded via `.gitignore`
 
 ### Commit Message Style
+
 - **Short, imperative, human** — "fix: remove gradients from theme", "add: DNS service documentation"
 - No verbose descriptions, no attribution lines
 - One logical change per commit
@@ -202,7 +208,7 @@ markup:
 ## Quick Reference for Agents
 
 | Question | Answer |
-|----------|--------|
+| ---------- | -------- |
 | How to add a new page? | Create `.md` in correct section with `title` front matter (Hugo hierarchy sets navigation) |
 | How to modify nav? | Edit `baseof.html` nav logic |
 | How to change theme colors? | Edit CSS variables in `theme.css` `:root` |

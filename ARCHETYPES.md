@@ -5,7 +5,7 @@ InfraDocs provides six archetypes for creating documentation pages. An archetype
 ## Available Archetypes
 
 | Archetype | File | Use for |
-|-----------|------|---------|
+| ----------- | ------ | --------- |
 | `default` | `archetypes/default.md` | General documentation pages |
 | `infrastructure` | `archetypes/infrastructure.md` | Compute, network, storage, facilities components |
 | `platform` | `archetypes/platform.md` | Virtualization, OS, containers, networking, storage platforms |
@@ -31,7 +31,7 @@ hugo new platforms/virtualization/proxmox.md --kind platform
 ## Supported Front Matter
 
 | Field | Type | Required | Description |
-|-------|------|----------|-------------|
+| ------- | ------ | ---------- | ------------- |
 | `title` | string | Yes | Page title |
 | `description` | string | No | Concise page description |
 | `type` | string | No | One of: default, infrastructure, platform, service, runbook, adr |

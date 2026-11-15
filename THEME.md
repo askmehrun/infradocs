@@ -7,7 +7,7 @@ The `infrabook` theme implements the Noir Matte design system.
 Edit `:root` variables in `themes/infrabook/assets/css/theme.css`:
 
 | Variable | Value | Purpose |
-|----------|-------|---------|
+| ---------- | ------- | --------- |
 | `--bg` | `#0f0f0f` | Flat matte carbon black background |
 | `--bg-elev` | `#171717` | Elevated surface (sidebar, cards) |
 | `--bg-elev-2` | `#1e1e1e` | Secondary elevation |

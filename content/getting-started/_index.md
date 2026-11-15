@@ -30,7 +30,7 @@ This section introduces the documentation framework, its scope, and how to use i
 
 Create new pages with the appropriate archetype:
 
-```
+```bash
 hugo new services/dns/example.md --kind service
 hugo new decisions/0002-example.md --kind adr
 hugo new runbooks/maintenance/example.md --kind runbook

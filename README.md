@@ -9,7 +9,7 @@ InfraDocs is a **general-purpose documentation framework**, not a site for one o
 ## What's included
 
 | Component | Purpose |
-|-----------|---------|
+| ----------- | --------- |
 | **Hugo static site** | Fast, secure, no-database documentation site |
 | **infrabook theme** | Noir Matte design — flat `#0f0f0f` carbon-black background, Iris `#5d3fd3` accent, no gradients, no glass |
 | **Atomic content structure** | One data point = one page, organized by section |
@@ -103,7 +103,7 @@ The included GitHub Actions workflow (`.github/workflows/deploy.yml`) builds, va
 
 ## Content structure
 
-```
+```text
 content/
 ├── _index.md                    # Home page
 ├── getting-started/             # Introduction, scope, docs guide
@@ -138,7 +138,7 @@ Each section has an `_index.md` section page. Child pages use `parent: Section N
 Custom Hugo theme by Mehran Askarnezhad.
 
 | Property | Value |
-|----------|-------|
+| ---------- | ------- |
 | Background | `#0f0f0f` flat matte carbon black |
 | Accent | `#5d3fd3` Iris (faded `#8a6bd3`, deep `#3a2580`) |
 | Sidebar | Fixed width, never scrolls with content |
@@ -153,7 +153,7 @@ Customize colors in `themes/infrabook/assets/css/theme.css` (`:root` variables).
 ## Commands
 
 | Task | Command |
-|------|---------|
+| ------ | --------- |
 | Dev server (live reload) | `hugo server --bind 0.0.0.0 --port 1313 --disableFastRender` |
 | Production build | `hugo --gc --minify` |
 | Clean build | `rm -rf public && hugo --gc --minify` |
@@ -166,10 +166,10 @@ Customize colors in `themes/infrabook/assets/css/theme.css` (`:root` variables).
 
 ## Scripts
 
-| Script | Purpose |
-|--------|---------|
-| `scripts/validate-content.sh` | Checks all markdown files have valid front matter |
-| `scripts/validate-links.sh` | Checks generated HTML for root-absolute links that break on subpath |
+| Script                        | Purpose                                                                       |
+|-------------------------------|-------------------------------------------------------------------------------|
+| `scripts/validate-content.sh` | Checks all markdown files have valid front matter                             |
+| `scripts/validate-links.sh`   | Checks generated HTML for root-absolute links that break on subpath           |
 
 ---
 

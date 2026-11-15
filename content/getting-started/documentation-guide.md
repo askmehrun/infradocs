@@ -3,8 +3,6 @@ title: Documentation Guide
 description: Complete onboarding path for new InfraDocs users.
 ---
 
-# Documentation Guide
-
 This guide walks you through setting up, using, validating, building, and deploying InfraDocs from scratch.
 
 ## 1. Clone the repository
@@ -19,20 +17,20 @@ cd <YOUR_REPO>
 Install Hugo v0.169.0+extended (required by the `infrabook` theme):
 
 ```bash
-# macOS
+## macOS
 brew install hugo
 
-# Linux (Debian/Ubuntu)
+## Linux (Debian/Ubuntu)
 sudo apt-get install hugo
 
-# Or download from https://gohugo.io/install/
+## Or download from https://gohugo.io/install/
 ```
 
 Verify:
 
 ```bash
 hugo version
-# Hugo Static Site Generator v0.169.0+extended linux/amd64 BuildDate=unknown
+## Hugo Static Site Generator v0.169.0+extended linux/amd64 BuildDate=unknown
 ```
 
 ## 3. Configure hugo.yaml
@@ -69,19 +67,19 @@ Open `http://localhost:1313/`.
 Use the appropriate archetype for your content type:
 
 ```bash
-# A service page
+## A service page
 hugo new services/dns/internal.md --kind service
 
-# A runbook
+## A runbook
 hugo new runbooks/maintenance/patching.md --kind runbook
 
-# An Architecture Decision Record
+## An Architecture Decision Record
 hugo new decisions/0002-database-choice.md --kind adr
 
-# A platform page
+## A platform page
 hugo new platforms/virtualization/proxmox.md --kind platform
 
-# Generic page
+## Generic page
 hugo new getting-started/welcome.md --kind default
 ```
 
@@ -128,7 +126,7 @@ Your site is live at `https://<YOUR_USERNAME>.github.io/<YOUR_REPO>/`.
 ## Archetypes at a glance
 
 | Archetype | Use for |
-|-----------|---------|
+| ----------- | --------- |
 | `default` | General documentation pages |
 | `infrastructure` | Compute, network, storage, facilities components |
 | `platform` | Virtualization, OS, containers, networking, storage platforms |

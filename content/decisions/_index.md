@@ -19,6 +19,6 @@ This section contains ADRs documenting the context, decision, and consequences o
 
 Use the `adr` archetype to create new decision records:
 
-```
+```bash
 hugo new decisions/0002-example-decision.md --kind adr
 ```
