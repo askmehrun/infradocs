@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.3-alpha] — Unreleased
+
+### Changes
+
+- Fix: align README with removed parent front matter and updated accent color (`#8a6bd3`)
+- Add: example leaf pages for all empty subsection directories (20 files across infrastructure, platforms, services, and runbooks)
+
 ## [v0.0.2-alpha] — 2026-11-14
 
 ### Stabilization, Quality, and Usability Release
