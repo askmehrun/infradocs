@@ -11,7 +11,7 @@ InfraDocs is a **general-purpose documentation framework**, not a site for one o
 | Component | Purpose |
 | ----------- | --------- |
 | **Hugo static site** | Fast, secure, no-database documentation site |
-| **infrabook theme** | Noir Matte design — flat `#0f0f0f` carbon-black background, Iris `#5d3fd3` accent, no gradients, no glass |
+| **infrabook theme** | Noir Matte design — flat `#0f0f0f` carbon-black background, Iris `#8a6bd3` accent, no gradients, no glass |
 | **Atomic content structure** | One data point = one page, organized by section |
 | **6 archetypes** | `default`, `infrastructure`, `platform`, `service`, `runbook`, `adr` |
 | **10 content sections** | Architecture, Infrastructure, Platforms, Services, Operations, Runbooks, Standards, Decisions, Glossary, Getting Started |
@@ -72,7 +72,7 @@ hugo new platforms/virtualization/proxmox.md --kind platform
 hugo new getting-started/welcome.md --kind default
 ```
 
-Each archetype sets the correct `parent` and `type` front matter so the page appears in the right section of the sidebar navigation.
+Each archetype sets the correct `type` front matter. Navigation is determined by where the file lives under `content/`.
 
 ### 4. Preview locally
 
@@ -118,7 +118,7 @@ content/
 └── glossary/                    # Term definitions
 ```
 
-Each section has an `_index.md` section page. Child pages use `parent: Section Name` in front matter to appear in the sidebar under that section.
+Each section has an `_index.md` section page. Child pages appear in the sidebar under that section based on where they live under `content/`.
 
 ---
 
@@ -140,7 +140,7 @@ Custom Hugo theme by Mehran Askarnezhad.
 | Property | Value |
 | ---------- | ------- |
 | Background | `#0f0f0f` flat matte carbon black |
-| Accent | `#5d3fd3` Iris (faded `#8a6bd3`, deep `#3a2580`) |
+| Accent | `#8a6bd3` Iris (deep `#3a2580`) |
 | Sidebar | Fixed width, never scrolls with content |
 | Links | No underlines — highlight only |
 | Active nav | Boxed with faded iris background |
